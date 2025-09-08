@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Calculator</title>
+</head>
+<body>
+    <script>
+function calculator(){ //Function so that the returns can work
+        var firstNumber = prompt("Enter first number: ");
+        if ((isNaN(firstNumber))) { //Validate input for first number
+           alert("Invalid input!");
+           return;
+    }
+
+    firstNumber = parseFloat(firstNumber); //Converts string to float number
+
+    var operator = prompt("Enter operator: ");
+
+    if (operator != "+" && operator != "-" && operator != "*" && operator != "/") { //Validate input for operator
+        alert("Invalid input!"); 
+        return;
+    }
+
+
+    var secondNumber = prompt("Enter second number: ");
+         if ((isNaN(secondNumber))) { //Validate input for second number
+            alert("Invalid input!");
+            return;
+    }
+
+    secondNumber = parseFloat(secondNumber);
+
+
+    if (operator == "+"){
+            var sum = firstNumber + secondNumber;
+    } else if (operator == "-"){
+            sum = firstNumber - secondNumber;
+    } else if (operator == "*"){
+            sum = firstNumber * secondNumber;
+    } else if (operator == "/"){
+            sum = firstNumber / secondNumber;
+    }
+
+    console.log("The answer is: " + sum);
+    alert("The answer is: " + sum);
+}
+
+calculator();
+    </script>
+</body>
+</html>
